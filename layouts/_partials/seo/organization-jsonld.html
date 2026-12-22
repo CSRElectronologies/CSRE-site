@@ -1,24 +1,45 @@
-{{- /* Organization + alternateName "CSRE" for search engines (Google rich results / knowledge panel signals). */ -}}
-{{- $desc := site.Params.description -}}
+{{- /* Business data for search engines: ProfessionalService (a LocalBusiness type) with address, contact,
+       area served and services, plus BlogPosting data on posts. Values come from params.business. */ -}}
 {{- $base := strings.TrimSuffix "/" site.BaseURL -}}
 {{- $url := printf "%s/" $base -}}
-{{- $logo := "" -}}
-{{- with site.Params.images -}}
-  {{- with index . 0 -}}
-    {{- with resources.Get . -}}
-      {{- $logo = .Permalink -}}
-    {{- end -}}
-  {{- end -}}
-{{- end -}}
+{{- $biz := site.Params.business | default (dict) -}}
 {{- $org := dict
   "@context" "https://schema.org"
-  "@type" "Organization"
-  "name" site.Title
-  "alternateName" (slice "CSRE")
+  "@type" "ProfessionalService"
+  "@id" (printf "%s#organization" $url)
+  "name" ($biz.name | default site.Title)
+  "alternateName" (slice ($biz.alternateName | default "CSRE"))
   "url" $url
-  "description" $desc
+  "description" site.Params.description
 -}}
-{{- with $logo -}}
-  {{- $org = merge $org (dict "logo" .) -}}
+{{- with $biz.logo }}{{ with resources.Get . }}{{ $org = merge $org (dict "logo" .Permalink "image" .Permalink) }}{{ end }}{{ end -}}
+{{- with $biz.email }}{{ $org = merge $org (dict "email" .) }}{{ end -}}
+{{- with $biz.telephone }}{{ $org = merge $org (dict "telephone" .) }}{{ end -}}
+{{- with $biz.address }}
+  {{- $org = merge $org (dict "address" (dict
+    "@type" "PostalAddress"
+    "streetAddress" .street
+    "addressLocality" .locality
+    "addressRegion" .region
+    "postalCode" .postalCode
+    "addressCountry" .country)) -}}
 {{- end -}}
-<script type="application/ld+json">{{ $org | jsonify }}</script>
+{{- with $biz.areaServed }}{{ $org = merge $org (dict "areaServed" .) }}{{ end -}}
+{{- with $biz.services }}{{ $org = merge $org (dict "knowsAbout" .) }}{{ end -}}
+{{- with $biz.sameAs }}{{ $org = merge $org (dict "sameAs" .) }}{{ end -}}
+<script type="application/ld+json">{{ $org | jsonify | safeJS }}</script>
+{{- if and .IsPage (eq .Section "post") }}
+  {{- $art := dict
+    "@context" "https://schema.org"
+    "@type" "BlogPosting"
+    "headline" .Title
+    "description" (.Description | default (.Summary | plainify))
+    "datePublished" (.Date.Format "2006-01-02")
+    "dateModified" (.Lastmod.Format "2006-01-02")
+    "mainEntityOfPage" .Permalink
+    "author" (dict "@type" "Organization" "name" site.Title "url" $url)
+    "publisher" (dict "@id" (printf "%s#organization" $url))
+  -}}
+  {{- with .Params.image }}{{ with resources.Get . }}{{ $art = merge $art (dict "image" .Permalink) }}{{ end }}{{ end -}}
+<script type="application/ld+json">{{ $art | jsonify | safeJS }}</script>
+{{- end }}

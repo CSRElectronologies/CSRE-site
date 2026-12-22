@@ -1,5 +1,7 @@
 title: "CSR Electronologies"
-description: "We specialize in transforming embedded ideas into real-world products — from prototype to production."
+# Home page <title> shown in Google (about 60 characters)
+homeTitle: "CSR Electronologies | Embedded Systems & PCB Design, Hanamkonda"
+description: "CSR Electronologies designs embedded systems, firmware and custom PCBs in Hanamkonda, Telangana, taking electronics from prototype to production."
 # Optional; rendered as <meta name="keywords"> (some engines still read it). Primary brand keyword: CSRE.
 keywords: "CSRE, CSR Electronologies, embedded systems, electronics design, firmware, hardware, India, Hanamkonda"
 images: 
@@ -12,11 +14,35 @@ favicons:
   backgroundColor: "#FFFFFF"
   faviconColor: "#000000"
 
-social:
-  dribbble: "/"
-  instagram: "/book-a-call"
-  facebook: "/book-a-call"
-  twitter: "/book-a-call"
+# Social profile links, shown as icons in the footer. Add real profile URLs only.
+# (The old values pointed to this site's own pages and produced a broken twitter:site tag.)
+# social:
+#   instagram: "https://www.instagram.com/your-handle"
+#   twitter: "your-x-handle"
+
+# Business details for Google (used by layouts/_partials/seo/organization-jsonld.html)
+business:
+  name: "CSR Electronologies"
+  alternateName: "CSRE"
+  logo: "images/logo.jpeg"
+  email: "info@csre.in"
+  telephone: "+91-9494852668"
+  address:
+    street: "#5-11-971, Pochammakunta"
+    locality: "Hanamkonda"
+    region: "Telangana"
+    postalCode: "506001"
+    country: "IN"
+  areaServed: ["Hanamkonda", "Warangal", "Hyderabad", "Telangana", "India"]
+  services:
+    - "Embedded product development"
+    - "Firmware development"
+    - "PCB design and manufacturing"
+    - "IoT and home automation"
+    - "Battery charging and monitoring systems"
+    - "Electronics compliance (BIS, WPC, EMI/EMC)"
+  # Add profile links here too once they exist (LinkedIn, Google Business Profile, IndiaMART)
+  sameAs: []
 
 location:
   - "#5-11-971, Pochammakunta, Hanamkonda, Telangana 506001"

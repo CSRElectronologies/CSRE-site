@@ -5,7 +5,7 @@ text: "From concept to production, we design, develop, and deliver custom Embedd
 
 buttons:
   - label: "How we work"
-    link: "#"
+    link: "/#services"
 
   - label: "Tech Journal"
     link: "/blog/"

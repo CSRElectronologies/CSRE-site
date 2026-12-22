@@ -1,10 +1,8 @@
 enable: true
 
-title: "We work with customers brands and startups "
+title: "We work with manufacturers, brands and startups"
 items:
   - "images/brands-amararaja.png"
   - "images/brands-patiot.png"
   - "images/brands-zeit.png"
-  - "images/brands-google.png"
-  - "images/brands-dropbox.png"
   

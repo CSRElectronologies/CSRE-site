@@ -1,13 +1,13 @@
 <section class="py-16">
   <div class="container mx-auto px-4">
     {{ with .title }}
-      <h1 class="text-primary mb-4 text-center text-4xl font-bold xl:text-6xl">{{ . }}</h1>
+      <h2 class="text-primary mb-4 text-center text-4xl font-bold xl:text-6xl">{{ . }}</h2>
     {{ end }}
     {{ with .featured }}
       <div class="grid grid-cols-12">
         <div class="col-span-12 flex flex-col justify-center xl:col-span-5">
           {{ with .image }}
-            {{ partial "utilities/image.html" ( dict "src" . "class" "mx-auto object-center object-contain") }}
+            {{ partial "utilities/image.html" ( dict "src" . "class" "mx-auto object-center object-contain" "alt" "Client testimonials") }}
           {{ end }}
         </div>
         <div class="col-span-12 flex flex-col justify-center xl:col-span-7">

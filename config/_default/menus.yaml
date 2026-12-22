@@ -4,7 +4,7 @@ main:
     weight: 1
 
   - name: "How we work"
-    url: "/#"
+    url: "/#services"
     weight: 2
 
   - name: "Our portfolio"
@@ -28,7 +28,7 @@ footer:
     weight: 1
 
   - name: "How we work"
-    url: "/#"
+    url: "/#services"
     weight: 2
 
   - name: "Our portfolio"
