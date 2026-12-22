@@ -1,11 +1,11 @@
 <section class="py-16">
   <div class="container mx-auto px-4">
     {{ with .title }}
-      <h1 class="text-primary mb-8 text-center text-6xl font-bold">{{ . }}</h1>
+      <h2 class="text-primary mb-8 text-center text-6xl font-bold">{{ . }}</h2>
     {{ end }}
     {{ with .image }}
       <div class="mb-8 flex items-center justify-center">
-        {{ partial "utilities/image.html" (dict "src" . "class" "h-auto w-full max-w-md xl:max-w-2xl object-contain") }}
+        {{ partial "utilities/image.html" (dict "src" . "class" "h-auto w-full max-w-md xl:max-w-2xl object-contain" "alt" "Start your electronics project with CSR Electronologies") }}
       </div>
     {{ end }}
     {{ with .button }}

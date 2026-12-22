@@ -3,8 +3,9 @@
     {{ range $i, $e := .items }}
       <div class="grid xl:grid-cols-2 xl:gap-8">
         <div class="{{ if (eq (mod $i 2) 0) }}xl:order-2{{ end }} flex flex-col items-center justify-center">
+          {{ $item := . }}
           {{ with .image }}
-            {{ partial "utilities/image" (dict "src" .) }}
+            {{ partial "utilities/image" (dict "src" . "alt" $item.title) }}
           {{ end }}
         </div>
         <div class="flex flex-col justify-center">
@@ -12,7 +13,7 @@
             <p class="text-secondary mb-2 text-center font-bold xl:text-start">{{ . }}</p>
           {{ end }}
           {{ with .title }}
-            <h1 class="text-primary mb-4 text-center text-4xl font-bold xl:text-start">{{ . }}</h1>
+            <h2 class="text-primary mb-4 text-center text-4xl font-bold xl:text-start">{{ . }}</h2>
           {{ end }}
           {{ with .text }}
             <p class="mb-6 text-center xl:text-start">{{ . }}</p>

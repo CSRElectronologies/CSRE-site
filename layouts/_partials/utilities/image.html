@@ -30,6 +30,10 @@
 {{ end }}
 {{ $srcset = delimit $srcset ", " }}
 
+{{/* Alt text: pass "alt" in the dict ("" marks a decorative image). Pass "eager" true for above-the-fold images. */}}
+{{ $alt := .alt | default "" }}
+{{ $loading := cond (.eager | default false) "eager" "lazy" }}
+
 {{/* Return the img element: */}}
 <img
   {{ with $resource.Permalink }}src="{{ . }}"{{ end }}
@@ -38,5 +42,7 @@
   {{ with $srcset }}srcset="{{ . }}"{{ end }}
   {{ with .sizes }}sizes="{{ . }}"{{ end }}
   {{ with .class }}class="{{ . }}"{{ end }}
-  alt="{{ . }}"
+  alt="{{ $alt }}"
+  loading="{{ $loading }}"
+  decoding="async"
 />
