@@ -3,8 +3,8 @@ main:
     url: "/#"
     weight: 1
 
-  - name: "How we work"
-    url: "/#services"
+  - name: "Services"
+    url: "/services/"
     weight: 2
 
   - name: "Our portfolio"
@@ -27,8 +27,8 @@ footer:
     url: "/#hero"
     weight: 1
 
-  - name: "How we work"
-    url: "/#services"
+  - name: "Services"
+    url: "/services/"
     weight: 2
 
   - name: "Our portfolio"
