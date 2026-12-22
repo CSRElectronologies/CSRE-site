@@ -13,7 +13,7 @@ Most hardware projects don't fail on the first prototype. They fail on the way f
 
 - **Requirements and architecture:** we turn your idea into a clear specification: what the product must sense, control and communicate, how it is powered, and what it has to cost.
 - **Electronics design:** schematics, component selection, bills of materials and [PCB layout](/services/pcb-design/), with an eye on cost, availability and manufacturability from day one.
-- **Firmware and connectivity:** [firmware](/services/firmware-development/) for the microcontroller, plus Wi-Fi, Bluetooth Low Energy, USB, CAN or RS485 links to apps, cloud servers and other equipment.
+- **Firmware and connectivity:** [firmware](/services/firmware-development/) for STM32, NXP, Microchip, ESP32 and Nordic nRF microcontrollers, plus Wi-Fi, Bluetooth Low Energy, USB, CAN or RS485 links to apps, cloud servers and other equipment.
 - **Prototypes and testing:** board bring-up, debugging and validation, so problems are found on the bench and not by your customers.
 - **Production support:** documentation, test procedures and help moving to volume manufacturing.
 - **Compliance in mind:** we design for Indian standards such as BIS, WPC and EMI/EMC from the start. Our [compliance guide](/post/electronics-compliance-guide/) explains why that matters.

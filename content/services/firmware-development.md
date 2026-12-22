@@ -1,6 +1,6 @@
 ---
 title: "Firmware Development & Integration"
-description: "Embedded firmware for STM32, ESP32 and Nordic nRF microcontrollers, with Wi-Fi, BLE, USB, CAN and RS485 integration, by CSR Electronologies, Hanamkonda."
+description: "Embedded firmware for STM32, NXP, Microchip, ESP32 and Nordic nRF microcontrollers, with Wi-Fi, BLE, USB, CAN and RS485 integration, by CSR Electronologies."
 date: 2026-12-22
 weight: 2
 image: "images/firmware.png"
@@ -20,7 +20,7 @@ Good hardware can still make a bad product if the firmware behind it is unreliab
 
 ## Platforms
 
-We work with the microcontroller families most used in Indian products today, including **STM32**, **ESP32** and **Nordic nRF**, and choose the platform that fits your cost, power and connectivity needs rather than the one we happen to like.
+We work with the microcontroller families most used in Indian products today, including **STM32**, **NXP**, **Microchip**, **ESP32** and **Nordic nRF**, and choose the platform that fits your cost, power and connectivity needs rather than the one we happen to like.
 
 ## Examples of our firmware work
 

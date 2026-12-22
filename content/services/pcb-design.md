@@ -11,7 +11,7 @@ A printed circuit board is where an electronics design becomes real. A careful l
 
 ## What we do
 
-- **Schematic design:** circuit design, component selection and a clean bill of materials, choosing parts that are available in India and fit your budget.
+- **Schematic design:** circuit design, component selection and a clean bill of materials, choosing parts that are available in India and fit your budget, including microcontrollers from STM32, NXP, Microchip, ESP32 and Nordic nRF families.
 - **PCB layout:** single-sided to multilayer boards, with attention to signal integrity, power integrity, grounding and thermal design.
 - **High-speed and mixed-signal layout:** impedance-controlled routing, length matching and careful decoupling for interfaces such as Ethernet and USB, alongside sensitive analog measurement circuits.
 - **Power electronics:** layouts that handle high currents safely, with the right clearances and protection.
