@@ -9,6 +9,10 @@ CSR Electronologies builds **embedded systems** and **electronics products**: po
 ## Essential pages
 
 - [Home](https://csre.in/): Hero, partner brands, portfolio, services, testimonials, and primary call-to-action.
+- [Services](https://csre.in/services/): Overview of what CSR Electronologies offers.
+- [Embedded product development](https://csre.in/services/embedded-product-development/): Concept to production for embedded products.
+- [Firmware development](https://csre.in/services/firmware-development/): Microcontroller firmware and Wi-Fi, BLE, USB, CAN and RS485 integration.
+- [PCB design and manufacturing](https://csre.in/services/pcb-design/): Schematics, multilayer layout and production support.
 - [Tech journal (posts)](https://csre.in/post/): Articles and guides; main editorial section.
 - [Book a call](https://csre.in/book-a-call/): Schedule a consultation (form and contact flow).
 

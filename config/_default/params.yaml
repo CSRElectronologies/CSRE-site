@@ -39,7 +39,6 @@ business:
     - "Firmware development"
     - "PCB design and manufacturing"
     - "IoT and home automation"
-    - "Battery charging and monitoring systems"
     - "Electronics compliance (BIS, WPC, EMI/EMC)"
   # Add profile links here too once they exist (LinkedIn, Google Business Profile, IndiaMART)
   sameAs: []
