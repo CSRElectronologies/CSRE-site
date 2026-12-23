@@ -1,6 +1,6 @@
 ---
 title: "Book a Call"
-description: "Book a call with CSR Electronologies to discuss your embedded systems, firmware or PCB design project."
+description: "Book a call with CSRE (CSR Electronologies) to discuss your embedded systems, firmware or PCB design project."
 url: "/book-a-call/"
 layout: "single"
 ---

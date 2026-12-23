@@ -11,7 +11,7 @@ image: "images/5035199.jpg"
 
 You have an idea for a smart device, a controller for your factory line or a connected product for your customers. You may even have a rough prototype on a breadboard. The hard part is what comes next: turning that idea into a product that can be built in hundreds or thousands, passes certification and keeps working in the field.
 
-This guide walks through the stages of electronic product development as we run them at CSR Electronologies, an embedded design company in Hanamkonda, Telangana that works with startups and manufacturers in Warangal, Hyderabad and across India. It is written for founders, product managers and manufacturers who want to know what the road looks like before they start.
+This guide walks through the stages of electronic product development as we run them at CSR Electronologies (CSRE), an embedded design company in Hanamkonda, Telangana that works with startups and manufacturers in Warangal, Hyderabad and across India. It is written for founders, product managers and manufacturers who want to know what the road looks like before they start.
 
 ## The eight stages at a glance
 

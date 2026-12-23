@@ -1,13 +1,13 @@
 ---
 title: "PCB Design & Manufacturing"
-description: "Custom PCB design, layout and manufacturing support for prototypes and production: multilayer boards, high-speed and power designs, by CSR Electronologies."
+description: "Custom PCB design, layout and manufacturing support for prototypes and production: multilayer boards, high-speed and power designs, by CSRE (CSR Electronologies)."
 date: 2026-12-22
 weight: 3
 image: "images/pcb-design.jpg"
 ---
 ## Boards that work on the first spin and scale to production
 
-A printed circuit board is where an electronics design becomes real. A careful layout saves weeks of debugging and the cost of extra board revisions. CSR Electronologies designs custom PCBs for prototypes and production, and helps you get them manufactured and assembled.
+A printed circuit board is where an electronics design becomes real. A careful layout saves weeks of debugging and the cost of extra board revisions. CSR Electronologies (CSRE) designs custom PCBs for prototypes and production, and helps you get them manufactured and assembled.
 
 ## What we do
 

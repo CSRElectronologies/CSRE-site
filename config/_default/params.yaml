@@ -1,9 +1,12 @@
-title: "CSR Electronologies"
+title: "CSRE (CSR Electronologies)"
+# Short brand name shown in the header and footer; the full name is shown beside it.
+brand: "CSRE"
+fullName: "CSR Electronologies"
 # Home page <title> shown in Google (about 60 characters)
-homeTitle: "CSR Electronologies | Embedded Systems & PCB Design, Hanamkonda"
-description: "CSR Electronologies designs embedded systems, firmware and custom PCBs in Hanamkonda, Telangana, taking electronics from prototype to production."
+homeTitle: "CSRE (CSR Electronologies) | Embedded & PCB Design, Hanamkonda"
+description: "CSRE (CSR Electronologies) designs embedded systems, firmware and custom PCBs in Hanamkonda, Telangana, taking electronics from prototype to production."
 # Optional; rendered as <meta name="keywords"> (some engines still read it). Primary brand keyword: CSRE.
-keywords: "CSRE, CSR Electronologies, embedded systems, electronics design, firmware, hardware, India, Hanamkonda"
+keywords: "CSRE, CSR Electronologies, CSRE electronics, CSRE embedded, CSRE Hanamkonda, CSRE Hyderabad, embedded systems, electronics design, firmware, hardware, India, Hanamkonda"
 images: 
   - "images/hero-image.png"
 
@@ -23,7 +26,8 @@ favicons:
 # Business details for Google (used by layouts/_partials/seo/organization-jsonld.html)
 business:
   name: "CSR Electronologies"
-  alternateName: "CSRE"
+  # Other names Google can match to the business. CSRE is the short name people search for.
+  alternateName: ["CSRE", "CSRE Electronics", "CSRE Electronologies"]
   logo: "images/logo.jpeg"
   email: "info@csre.in"
   telephone: "+91-9494852668"
@@ -51,5 +55,5 @@ contact:
   - "csrelectronologies@gmail.com"
   - "9494852668"
 
-copyright: "© 2025 CSR Electronologies All Rights Reserved"
+copyright: "© 2025 CSRE (CSR Electronologies). All rights reserved."
 

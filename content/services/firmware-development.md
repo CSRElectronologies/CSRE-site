@@ -1,13 +1,13 @@
 ---
 title: "Firmware Development & Integration"
-description: "Embedded firmware for STM32, NXP, Microchip, ESP32 and Nordic nRF microcontrollers, with Wi-Fi, BLE, USB, CAN and RS485 integration, by CSR Electronologies."
+description: "Embedded firmware for STM32, NXP, Microchip, ESP32 and Nordic nRF microcontrollers, with Wi-Fi, BLE, USB, CAN and RS485 integration, by CSRE (CSR Electronologies)."
 date: 2026-12-22
 weight: 2
 image: "images/firmware.png"
 ---
 ## Firmware that makes the hardware dependable
 
-Good hardware can still make a bad product if the firmware behind it is unreliable. CSR Electronologies writes firmware for microcontrollers and their peripherals, and makes sure it fits the hardware it runs on, the apps and servers it talks to, and the way your customers will use it.
+Good hardware can still make a bad product if the firmware behind it is unreliable. CSR Electronologies (CSRE) writes firmware for microcontrollers and their peripherals, and makes sure it fits the hardware it runs on, the apps and servers it talks to, and the way your customers will use it.
 
 ## What we do
 

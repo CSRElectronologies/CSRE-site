@@ -1,13 +1,13 @@
 ---
 title: "Embedded Product Development"
-description: "End-to-end embedded product development in Hanamkonda, Telangana: requirements, hardware, firmware, prototypes and production support from CSR Electronologies."
+description: "End-to-end embedded product development in Hanamkonda, Telangana: requirements, hardware, firmware, prototypes and production support from CSRE (CSR Electronologies)."
 date: 2026-12-22
 weight: 1
 image: "images/circuit-board.png"
 ---
 ## From an idea to a product you can ship
 
-Most hardware projects don't fail on the first prototype. They fail on the way from a prototype that works on the bench to a product that can be built in hundreds or thousands, passes certification and keeps working in the field. CSR Electronologies covers that whole path, so you work with one team from the first sketch to the production line.
+Most hardware projects don't fail on the first prototype. They fail on the way from a prototype that works on the bench to a product that can be built in hundreds or thousands, passes certification and keeps working in the field. CSR Electronologies (CSRE) covers that whole path, so you work with one team from the first sketch to the production line.
 
 ## What we do
 

@@ -1,4 +1,4 @@
-# CSR Electronologies (CSRE)
+# CSRE (CSR Electronologies)
 
 > Embedded electronics engineering from prototype to production — **CSRE**, **CSR Electronologies**, **https://csre.in/**
 
