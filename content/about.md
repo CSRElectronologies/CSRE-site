@@ -23,8 +23,9 @@ CSRE designs custom electronics and stays with them from the first idea to the p
 - A Bluetooth-connected SpO₂ and heart rate monitor for a medical device OEM.
 - An electronics lab with test benches and soldering workstations for KITS Warangal.
 - Special-purpose machines for pharmaceutical clients in Hyderabad.
+- A temperature transmitter for Toshniwal Industries Pvt. Ltd. (TIPL), now in development.
 
-Manufacturers such as Amara Raja, PAT IoT and Zeit have worked with us.
+Manufacturers such as Amara Raja, PAT IoT, Zeit and Toshniwal Industries (TIPL) have worked with us.
 
 ## Questions people ask about CSRE
 
