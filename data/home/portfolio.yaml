@@ -1,5 +1,21 @@
 enable: true
 
+# Client projects: shown as cards under the featured project, inside the "Our portfolio" section.
+clientsTitle: "What CSRE has built for clients"
+clients:
+  - name: "Amara Raja"
+    logo: "images/brands-amararaja.png"
+    text: "Charging system with electrolyte temperature monitoring for lead-acid production."
+  - name: "PAT IoT Solutions"
+    logo: "images/brands-patiot.png"
+    text: "Home automation hardware and firmware."
+  - name: "Zeit Systems"
+    logo: "images/brands-zeit.png"
+    text: "Control systems for special-purpose machine (SPM) manufacturing."
+  - name: "Toshniwal Industries (TIPL)"
+    logo: "images/brands-tipl.png"
+    text: "Temperature transmitter, in development."
+
 items:
   - image: "images/Smart-home.png"
     pretitle: "Portfolio Service"

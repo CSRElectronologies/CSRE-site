@@ -30,5 +30,26 @@
         </div>
       </div>
     {{ end }}
+    {{ with .clients }}
+      <div class="mt-16 xl:mt-24">
+        {{ with $.clientsTitle }}
+          <h2 class="text-primary mb-10 text-center text-3xl font-bold">{{ . }}</h2>
+        {{ end }}
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
+          {{ range . }}
+            {{ $c := . }}
+            <div class="bg-tertiary flex flex-col items-center gap-4 rounded-lg p-6 text-center">
+              {{ with .logo }}
+                <div class="flex h-12 items-center">
+                  {{ partial "utilities/image" (dict "src" . "class" "h-10 w-auto" "alt" (printf "%s logo" $c.name)) }}
+                </div>
+              {{ end }}
+              <h3 class="text-primary text-lg font-semibold">{{ .name }}</h3>
+              <p class="text-sm">{{ .text }}</p>
+            </div>
+          {{ end }}
+        </div>
+      </div>
+    {{ end }}
   </div>
 </section>
