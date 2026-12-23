@@ -1,3 +1,3 @@
 ---
-title: "CSR Electronologies"
+title: "CSRE (CSR Electronologies)"
 ---

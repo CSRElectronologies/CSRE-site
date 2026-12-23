@@ -8,7 +8,7 @@
   "@type" "ProfessionalService"
   "@id" (printf "%s#organization" $url)
   "name" ($biz.name | default site.Title)
-  "alternateName" (slice ($biz.alternateName | default "CSRE"))
+  "alternateName" (cond (reflect.IsSlice $biz.alternateName) $biz.alternateName (slice ($biz.alternateName | default "CSRE")))
   "url" $url
   "description" site.Params.description
 -}}
@@ -28,6 +28,20 @@
 {{- with $biz.services }}{{ $org = merge $org (dict "knowsAbout" .) }}{{ end -}}
 {{- with $biz.sameAs }}{{ $org = merge $org (dict "sameAs" .) }}{{ end -}}
 <script type="application/ld+json">{{ $org | jsonify | safeJS }}</script>
+{{- /* Site name for Google Search results: Google shows the WebSite "name" as the site name when it can.
+       CSRE is the preferred name; the full name and domain are alternates. Home page only, as Google asks. */ -}}
+{{- if .IsHome }}
+  {{- $site := dict
+    "@context" "https://schema.org"
+    "@type" "WebSite"
+    "@id" (printf "%s#website" $url)
+    "name" (site.Params.brand | default "CSRE")
+    "alternateName" (slice ($biz.name | default "CSR Electronologies") "csre.in")
+    "url" $url
+    "publisher" (dict "@id" (printf "%s#organization" $url))
+  -}}
+<script type="application/ld+json">{{ $site | jsonify | safeJS }}</script>
+{{- end }}
 {{- if and .IsPage (eq .Section "post") }}
   {{- $art := dict
     "@context" "https://schema.org"
@@ -37,7 +51,7 @@
     "datePublished" (.Date.Format "2006-01-02")
     "dateModified" (.Lastmod.Format "2006-01-02")
     "mainEntityOfPage" .Permalink
-    "author" (dict "@type" "Organization" "name" site.Title "url" $url)
+    "author" (dict "@type" "Organization" "name" ($biz.name | default site.Title) "url" $url)
     "publisher" (dict "@id" (printf "%s#organization" $url))
   -}}
   {{- with .Params.image }}{{ with resources.Get . }}{{ $art = merge $art (dict "image" .Permalink) }}{{ end }}{{ end -}}
