@@ -39,3 +39,7 @@ footer:
   - name: "Blog"
     url: "/blog"
     weight: 4
+
+  - name: "About CSRE"
+    url: "/about/"
+    weight: 5
