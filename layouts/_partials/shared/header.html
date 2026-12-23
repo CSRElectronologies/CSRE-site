@@ -1,14 +1,11 @@
 <nav class="">
   <div class="container mx-auto flex items-center justify-between px-4 py-6">
     <a class="flex items-center" href="{{ .Site.BaseURL }}">
-      {{ partial "utilities/image.html" (dict "src" "images/logo.jpeg" "class" "size-8 xl:size-11" "alt" "CSRE (CSR Electronologies) logo" "eager" true) }}
-      <span class="ml-2 flex flex-col leading-none">
-        <span
-          class="text-primary text-xl font-normal uppercase xl:text-3xl"
-          style="font-family: 'Library 3 AM', sans-serif;"
-        >{{ site.Params.brand | default site.Title }}</span>
-        {{ with site.Params.fullName }}<span class="text-primary text-xs xl:text-sm">{{ . }}</span>{{ end }}
-      </span>
+      {{ partial "utilities/image.html" (dict "src" "images/logo.jpeg" "class" "size-8 xl:size-11" "alt" "CSR Electronologies logo" "eager" true) }}
+      <span
+        class="text-primary text-xl font-normal uppercase xl:text-3xl"
+        style="font-family: 'Library 3 AM', sans-serif;"
+      >{{ site.Params.fullName | default .Site.Title }}</span>
     </a>
     <button
       class="cursor-pointer xl:hidden"
@@ -26,14 +23,11 @@
     >
       <div class="container absolute top-0 mx-auto flex items-center justify-between px-4 py-6 xl:hidden">
         <a class="flex items-center xl:hidden" href="{{ .Site.BaseURL }}">
-          {{ partial "utilities/image.html" (dict "src" "images/logo.jpeg" "class" "size-6 xl:size-8" "alt" "CSRE (CSR Electronologies) logo") }}
-          <span class="ml-2 flex flex-col leading-none">
-            <span
-              class="text-primary text-xl font-normal uppercase xl:text-3xl"
-              style="font-family: 'Library 3 AM', sans-serif;"
-            >{{ site.Params.brand | default site.Title }}</span>
-            {{ with site.Params.fullName }}<span class="text-primary text-xs xl:text-sm">{{ . }}</span>{{ end }}
-          </span>
+          {{ partial "utilities/image.html" (dict "src" "images/logo.jpeg" "class" "size-6 xl:size-8" "alt" "CSR Electronologies logo") }}
+          <span
+            class="text-primary text-xl font-normal uppercase xl:text-3xl"
+            style="font-family: 'Library 3 AM', sans-serif;"
+          >{{ site.Params.fullName | default .Site.Title }}</span>
         </a>
         <button
           class="cursor-pointer xl:hidden"
