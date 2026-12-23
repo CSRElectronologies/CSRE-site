@@ -33,6 +33,8 @@ Most hardware projects don't fail on the first prototype. They fail on the way f
 4. **Test and refine:** we test against the specification and fix what needs fixing.
 5. **Production handover:** you get the design files, documentation and support for manufacturing.
 
+For a closer look at each stage, read our [step-by-step guide to developing an electronic product in India](/post/electronic-product-development-india/).
+
 ## Who we work with
 
 Startups building their first product, manufacturers who need custom equipment for their lines, and institutions that need electronics labs and test setups. We are based in Hanamkonda, Telangana, and work with clients in Warangal, Hyderabad and across India.

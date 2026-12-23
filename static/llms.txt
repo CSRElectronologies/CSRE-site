@@ -16,8 +16,9 @@ CSR Electronologies builds **embedded systems** and **electronics products**: po
 - [Tech journal (posts)](https://csre.in/post/): Articles and guides; main editorial section.
 - [Book a call](https://csre.in/book-a-call/): Schedule a consultation (form and contact flow).
 
-## Featured article
+## Featured articles
 
+- [How to develop an electronic product in India](https://csre.in/post/electronic-product-development-india/): Step-by-step guide from specification, PCB design and firmware to EVT/DVT/PVT validation, BIS and WPC compliance, and production.
 - [Electronics standards & compliance in India](https://csre.in/post/electronics-compliance-guide/): Practical guide to BIS, WPC, EMI/EMC, design practices, and certification-oriented engineering.
 
 ## Discovery
